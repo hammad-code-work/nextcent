@@ -1,0 +1,317 @@
+/*BASIC STYLING= this styling applied on multiple classes so you can use where you need*/
+/*Universal Selector*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+    /*border: .1rem solid red;*/
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.between {
+    justify-content: space-between;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: auto;
+    padding-inline: 1.5rem;
+}
+
+li {
+    list-style: none;
+}
+
+.gap-2 {
+    gap: 2rem;
+}
+
+.gap-3 {
+    gap: 3rem;
+}
+.gap-4 {
+    gap: 4rem;
+}
+
+.gap-6 {
+    gap: 6rem;
+}
+
+.gap-8 {
+    gap: 8rem;
+}
+
+.gap-10 {
+    gap: 10rem;
+}
+
+h1 {
+    color: #4D4D4D;
+    margin-bottom: 20px;
+
+
+
+}
+h3 {
+    font-size: 24px;
+
+    color: #4D4D4D;
+
+}
+
+h4 {
+    color: #4CAF4F;
+}
+
+h5 {
+    color: #717171;
+}
+p {
+    color: #717171;
+    line-height: 3.5rem;
+}
+
+.mt-4 {
+    /*for margin*/
+    margin-top: 4rem;
+}
+
+.login {
+    color: #4CAF4F;
+}
+
+.btn {
+    padding: .9rem 2rem;
+    background-color: #4CAF4F;
+    display: inline-block;
+    border-radius: 1rem;
+    color: white;
+
+}
+
+.btn:hover {
+    background: #212121;
+}
+
+.p-top {
+    padding-bottom: 10rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    /*For center image
+    display: block;
+    For remove image space & making it inline*/
+}
+
+.text-center {
+    /*For headings styling*/
+    text-align: center;
+    justify-content: center;
+
+
+}
+
+/*1.HEADER=navbar*/
+.navbar {
+    min-height: 14vh;
+}
+
+/*2.SECTIONS= hero section*/
+.hero-section {
+    min-height: calc(100vh - 4vh);
+    /* ALL SECTION SETTING SIZE=100vh is total height of page/view port & we have already take 14vh of navbar so minus 14 from 100 via calculation*/
+}
+
+h1 {
+    color: #4D4D4D;
+}
+
+.yearscolor h1 {
+    color: #4CAF4F;
+    padding-bottom: 1rem;
+}
+
+
+
+.content,
+.image-container {
+    /*flex: 1; is to create responsive and dynamic layouts where space is distributed efficiently among elements.*/
+    flex: 1;
+    /*for mobile/resposive*/
+    flex-basis: 300px;
+
+
+}
+
+/*B=SECTION CLIENT INTRO*/
+.intro {
+    text-align: center;
+}
+
+/*C=SECTION COMMUNITY*/
+.community {
+    text-align: center;
+}
+
+/*D=SECTION SPENDING*/
+
+.image-container {
+    display: flex;
+    align-items: center;
+    /* Vertically align the items */
+
+}
+
+
+
+.button {
+    padding: .9rem 2rem;
+    background-color: #4CAF4F;
+    display: inline-block;
+    border-radius: 1rem;
+    color: white;
+    margin-right: 76%;
+}
+
+/*E=SECTION HELPING*/
+.helping {
+    background: #F5F7FA;
+    border-radius: 12px;
+    padding: 40px 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.left-section .h-1 {
+    color: #4CAF4F;
+}
+
+.right-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 40px;
+}
+
+
+.stat-label {
+    font-size: 13px;
+    color: #717171;
+    font-weight: 400;
+}
+
+/*F= SECTION CALENDER*/
+.calenderh-5 {
+    color: #717171;
+    text-align: left;
+
+}
+
+.h-6 {
+    color: #89939E;
+}
+
+
+
+.frame {
+    padding-right: 10rem;
+}
+
+/*G= SECTION CUSTOMER*/
+
+.image-9 {
+    width: 300px;
+    /* Sets the width */
+    height: 300;
+    /* Height adjusts proportionally to maintain aspect ratio */
+}
+
+.p-right {
+    padding-left: 8rem;
+    /*padding-bottom: 4rem;*/
+}
+
+.h-5 {
+    color: #717171;
+    text-align: left;
+    padding-left: 2rem;
+    padding-top: 4rem;
+}
+
+/*H=SECTION COMMUNITYUPDATE*/
+.h-2 {
+    color: #4D4D4D;
+}
+
+.service-card {
+
+    width: 300px;
+    /* Example: set a fixed width */
+    height: 300px;
+    /* Example: set a fixed height */
+    /* Other styles for your card, e.g., padding, margin, box-shadow */
+
+}
+
+.para {
+
+    /* Sets the text to a weight between normal (400) and bold (700) */
+    font-weight: 600;
+
+    /* Sets the size of the text to 64 pixels */
+    font-size: 25px;
+}
+
+.para h1 {
+    color: #263238;
+}
+
+.mt-left {
+    Margin-left: 7%;
+}
+
+/*3.FOOTER*/
+
+.footer-container {
+
+    /*spacing from top*/
+    padding-block: 1.5rem;
+    background: #263238;
+}
+
+.footer-container .flex {
+    /*for making our menu flex*/
+    align-items: flex-start;
+}
+
+.footer-wrapper {
+    flex: 1;
+    flex-basis: 150px;
+    /*For Mobile/resposive*/
+}
+
+
+
+
+
+
+.color {
+    color: #FFFFFF;
+}
+
+.companycolor h3 {
+    color: #FFFFFF;
+}
